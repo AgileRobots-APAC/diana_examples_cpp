@@ -38,7 +38,7 @@ Or test all versions at once:
 ./scripts/test-ubuntu.sh all
 ```
 
-Each container configures CMake, builds the 12 examples, checks the shared library dependencies of `libDianaApi.so`, and runs `01_connection --list-models`. It does not connect to a robot and does not execute `--run`.
+Each container configures CMake, builds the 13 examples, checks the shared library dependencies of `libDianaApi.so`, and runs `01_connection --list-models`. It does not connect to a robot and does not execute `--run`.
 
 Docker switches to the Aliyun Ubuntu APT mirror by default before installing build tools. The Ubuntu 18.04 base image has no certificate package before the first update, so HTTP is used by default. After build tools are installed, the container has `ca-certificates`. If the Tsinghua mirror is faster from your network, temporarily specify:
 

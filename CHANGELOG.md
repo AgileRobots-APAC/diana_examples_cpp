@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) | [中文](CHANGELOG.cn.md)
 
+## 1.1.0
+
+- Add example `13_sendTorque_rt`: `enableTorqueReceiver` and periodic `sendTorque_rt` torque streaming (dry-run by default; requires a 7-axis robot, `--model` and `--run`).
+
 ## 1.0.0
 
 - Initial release: 12 C++ examples covering connection, robot state and diagnostics, joint and Cartesian motion, kinematics, I/O, TCP and frames, motion limits, and path / waypoints.

@@ -65,6 +65,7 @@ The following links describe the command, parameters, and usage notes for each r
 - [10 Jog motion](examples/10_jog_motion/README.md)
 - [11 Force guarded motion](examples/11_force_guarded_motion/README.md)
 - [12 Realtime ServoL](examples/12_servoL_realtime/README.md)
+- [13 SendTorque Realtime](examples/13_sendTorque_rt/README.md)
 
 ### Example Function Overview
 
@@ -84,6 +85,7 @@ Complete the relevant tutorial and read the safety notes before running examples
 | [`10_jog_motion`](examples/10_jog_motion/README.md) | Low-speed, short-duration J1 jog example | No, requires `--run` |
 | [`11_force_guarded_motion`](examples/11_force_guarded_motion/README.md) | Low-speed Cartesian motion stopped by a force threshold | No, requires `--run` |
 | [`12_servoL_realtime`](examples/12_servoL_realtime/README.md) | 10 ms realtime `servoL_ex` command example | No, requires `--run` |
+| [`13_sendTorque_rt`](examples/13_sendTorque_rt/README.md) | Realtime `sendTorque_rt` torque streaming example | No, requires `--run` |
 
 ## Runtime Setup
 
@@ -185,7 +187,7 @@ The examples also call `getJointCount()` after connecting to validate the model 
 
 ## Compatibility Tests
 
-Docker smoke tests build all 12 examples, check SDK dynamic library dependencies, and run `--list-models` without connecting to a robot:
+Docker smoke tests build all 13 examples, check SDK dynamic library dependencies, and run `--list-models` without connecting to a robot:
 
 ```bash
 ./scripts/test-ubuntu.sh 18.04
@@ -216,6 +218,7 @@ The examples and tutorials are based on the Diana industrial robot API manual fo
 
 | Examples version | SDK version | SDK `version` file |
 |---|---|---|
+| 1.1.0 | 3.3.0 | `industry-v3.3.0.260211` |
 | 1.0.0 | 3.3.0 | `industry-v3.3.0.260211` |
 
 The SDK submodule is pinned to the SDK tag listed above. To use another SDK version, see "SDK Setup" and verify the examples against it before use.

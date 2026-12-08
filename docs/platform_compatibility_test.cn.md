@@ -38,7 +38,7 @@ git submodule update --init --recursive
 ./scripts/test-ubuntu.sh all
 ```
 
-每个容器会配置 CMake、编译 12 个示例、检查 `libDianaApi.so` 的动态库依赖，并运行 `01_connection --list-models`。不会连接机器人，也不会执行 `--run`。
+每个容器会配置 CMake、编译 13 个示例、检查 `libDianaApi.so` 的动态库依赖，并运行 `01_connection --list-models`。不会连接机器人，也不会执行 `--run`。
 
 Docker 默认在安装构建工具前切换到阿里云 Ubuntu APT 源。Ubuntu 18.04 基础镜像在首次更新前没有证书包，因此默认使用 HTTP；完成构建工具安装后容器已具备 `ca-certificates`。若网络到清华镜像更快，可临时指定：
 

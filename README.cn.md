@@ -65,6 +65,7 @@ Thor series (6 axes)
 - [10 点动运动](examples/10_jog_motion/README.cn.md)
 - [11 力阈值停止](examples/11_force_guarded_motion/README.cn.md)
 - [12 ServoL 实时下发](examples/12_servoL_realtime/README.cn.md)
+- [13 SendTorque 实时下发](examples/13_sendTorque_rt/README.cn.md)
 
 ### 例程功能概览
 
@@ -84,6 +85,7 @@ Thor series (6 axes)
 | [`10_jog_motion`](examples/10_jog_motion/README.cn.md) | 低速、短时长 J1 点动示例 | 否，需 `--run` |
 | [`11_force_guarded_motion`](examples/11_force_guarded_motion/README.cn.md) | 低速笛卡尔运动中的力阈值停止示例 | 否，需 `--run` |
 | [`12_servoL_realtime`](examples/12_servoL_realtime/README.cn.md) | 10 ms 周期 `servoL_ex` 下发示例 | 否，需 `--run` |
+| [`13_sendTorque_rt`](examples/13_sendTorque_rt/README.cn.md) | `sendTorque_rt` 力矩流式下发示例 | 否，需 `--run` |
 
 ## 运行前准备
 
@@ -146,7 +148,7 @@ SDK 的目录结构与依赖库清单见 [`third_party/diana_sdk_cpp/README.cn.m
 
 ### Ubuntu 平台兼容性测试
 
-Docker 冒烟测试会构建全部 12 个示例、检查 SDK 动态库依赖并运行无机器人连接的 `--list-models`：
+Docker 冒烟测试会构建全部 13 个示例、检查 SDK 动态库依赖并运行无机器人连接的 `--list-models`：
 
 ```bash
 ./scripts/test-ubuntu.sh 18.04
@@ -215,6 +217,7 @@ flowchart TD
     io --> jog["10_jog_motion"]
     jog --> force_guard["11_force_guarded_motion"]
     force_guard --> servo_l["12_servoL_realtime"]
+    servo_l --> torque_rt["13_sendTorque_rt"]
 ```
 
 ## 仓库结构
@@ -238,6 +241,7 @@ flowchart TD
 
 | 示例版本 | SDK 版本 | SDK `version` 文件 |
 |---|---|---|
+| 1.1.0 | 3.3.0 | `industry-v3.3.0.260211` |
 | 1.0.0 | 3.3.0 | `industry-v3.3.0.260211` |
 
 SDK 子模块固定到上表对应的 SDK tag。需要使用其他 SDK 版本时，请参阅“SDK 准备”，并在使用前自行验证示例。

@@ -2,6 +2,10 @@
 
 [English](CHANGELOG.md) | [中文](CHANGELOG.cn.md)
 
+## 1.1.0
+
+- 新增示例 `13_sendTorque_rt`：`enableTorqueReceiver` 与周期 `sendTorque_rt` 力矩下发（默认 dry-run，需 7 轴机器人、`--model` 和 `--run`）。
+
 ## 1.0.0
 
 - 首个版本：12 个 C++ 示例，涵盖连接、状态与诊断、关节运动、笛卡尔运动、运动学、IO、TCP 与坐标系、运动限制、路径与路点。
